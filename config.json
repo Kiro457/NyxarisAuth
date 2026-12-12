@@ -1,0 +1,50 @@
+{
+  "brand": "NYXARIS",
+  "prefix": "!",
+  "ownerId": "PUT_OWNER_DISCORD_ID_HERE",
+  "welcomeChannelId": "",
+  "goodbyeChannelId": "",
+  "logChannelId": "",
+  "ticketCategoryId": "",
+  "supportRoleId": "",
+  "ticketStaffRoleId": "",
+  "autoRoleId": "",
+  "inviteReward": 100,
+  "dailyReward": 250,
+  "currencyName": "Shards",
+  "keyInviteRequirement": 20,
+  "antiSpam": {
+    "enabled": true,
+    "maxMessages": 6,
+    "intervalMs": 7000,
+    "timeoutMs": 60000
+  },
+  "antiLink": {
+    "enabled": false,
+    "allowInvites": false
+  },
+  "buyer": {
+    "hwidCooldownHours": 24,
+    "flowauthResetCommand": "/key reset-hwid"
+  },
+  "flowauthEndpoints": {
+    "keyLookup": {
+      "method": "GET",
+      "path": "/projects/{project}/keys/{key}"
+    },
+    "keyRevoke": {
+      "method": "DELETE",
+      "path": "/projects/{project}/keys/{key}"
+    },
+    "hwidReset": {
+      "method": "POST",
+      "path": "/keys/{keyId}/reset-hwid"
+    }
+  },
+  "antiRaid": {
+    "enabled": false,
+    "joins": 8,
+    "seconds": 10,
+    "minAccountHours": 24
+  }
+}
